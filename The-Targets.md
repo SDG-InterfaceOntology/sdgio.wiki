@@ -1,4 +1,5 @@
-Targets as stated [here](https://sustainabledevelopment.un.org/post2015/transformingourworld) (retrieved 2015-09-09)
+Targets as stated [here](https://sustainabledevelopment.un.org/post2015/transformingourworld) (retrieved 2015-09-09).
+Each target is related to a goal, which delimits each section of the content below. The goals are listed [here](https://github.com/SDG-InterfaceOntology/sdgio/wiki/The-SDGs)
 
 ## Goal  1. End poverty in all its forms everywhere
 
