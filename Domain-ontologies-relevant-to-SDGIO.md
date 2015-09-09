@@ -5,7 +5,7 @@ However, many classes should reside in domain ontologies. While some of these do
 **Work in progress**
 
 Domain | Relevant Targets | Candidate or *adopted* Ontologies | Notes
-----|----|----
+----|----|----|----
 Environment and climate | |*[ENVO](www.environmentontology.org)* | Climate is work in progress
 Populations and Communities | |*[PCO]()*| Human communities 
 Chemicals and waste || *[CHEBI]()*|
