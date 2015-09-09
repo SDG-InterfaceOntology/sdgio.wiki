@@ -10,10 +10,10 @@ Environment and climate | |*[ENVO](www.environmentontology.org)* | Climate is wo
 Populations and Communities | |*[PCO]()*| Human communities | Unlikely
 Chemicals and waste || *[CHEBI]()*| | Unlikely
 Diseases || IDO | | Possible for other disease types
-Hazards || | Many hazards are classes in ontologies such as ENVO (e.g. `earthquake`) or PCO (e.g. 'population of grasshoppers' with a 'pest' disposition). Defining hazard as a disposition and importing may be the way to go here. | Yes
-Food ||*[ENVO](www.environmentontology.org)* | ENVO is incubating some food classes (environments of many microbes). This would be better as its own ontology with better links to the FAO. | Yes
+Hazards, accidents and exposures, disasters || | Many hazards are classes in ontologies such as ENVO (e.g. `earthquake`) or PCO (e.g. 'population of grasshoppers' with a 'pest' disposition). Defining hazard as a disposition and importing may be the way to go here. | Yes
+Food ||*[ENVO](www.environmentontology.org)* | ENVO is incubating some food classes (environments of many microbes). This domain needs its own ontology with better links to the FAO. | Yes
 Qualities || PATO | 'impoverished', 'resilient', 'robust' belong here, perhaps. | Unlikely
-Human social processes || NA | processes such as education, immunisation, enforcement, environmental conservation, and benefit sharing probably belong here. | Yes
+Human social and economic processes || NA | processes such as education, agricultural activities, immunisation, enforcement, environmental conservation, and benefit sharing probably belong here. | Yes
 Economic entities and processes | | | Links to [SEEA](http://unstats.un.org/unsd/envaccounting/seea.asp) are relevant here. | Yes
 Legal entities and processes || IAO | For example: land rights, access rights, legally-binding policy documents | Yes
 
