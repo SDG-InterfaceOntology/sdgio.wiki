@@ -4,15 +4,19 @@ However, many classes should reside in domain ontologies. While some of these do
 
 **Work in progress**
 
-Domain | Relevant Targets | Candidate or *adopted* Ontologies | Notes
-----|----|----|----
-Environment and climate | |*[ENVO](www.environmentontology.org)* | Climate is work in progress
-Populations and Communities | |*[PCO]()*| Human communities 
-Chemicals and waste || *[CHEBI]()*|
-Diseases || IDO |
-Food ||*[ENVO](www.environmentontology.org)* []|
-|||
-|||
+Domain | Relevant Targets | Relevant ontologies | Notes | Need for new ontologies
+----|----|----|----|----
+Environment and climate | |*[ENVO](www.environmentontology.org)* | Climate is work in progress | Unlikely
+Populations and Communities | |*[PCO]()*| Human communities | Unlikely
+Chemicals and waste || *[CHEBI]()*| | Unlikely
+Diseases || IDO | | Possible for other disease types
+Hazards || | Many hazards are classes in ontologies such as ENVO (e.g. `earthquake`) or PCO (e.g. 'population of grasshoppers' with a 'pest' disposition). Defining hazard as a disposition and importing may be the way to go here. | Yes
+Food ||*[ENVO](www.environmentontology.org)* | ENVO is incubating some food classes (environments of many microbes). This would be better as its own ontology with better links to the FAO. | Yes
+Qualities || PATO | 'impoverished', 'resilient', 'robust' belong here, perhaps. | Unlikely
+Human social processes || NA | processes such as education, immunisation, enforcement, environmental conservation, and benefit sharing probably belong here. | Yes
+Economic entities and processes | | | Links to [SEEA](http://unstats.un.org/unsd/envaccounting/seea.asp) are relevant here. | Yes
+Legal entities and processes || IAO | For example: land rights, access rights, legally-binding policy documents | Yes
+
 
 
 
