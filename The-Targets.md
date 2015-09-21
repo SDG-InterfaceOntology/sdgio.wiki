@@ -150,6 +150,8 @@ See [Issue 16](https://github.com/SDG-InterfaceOntology/sdgio/issues/16)
 
 ## Goal  13. Take urgent action to combat climate change and its impacts*
 
+See [Issue 18](https://github.com/SDG-InterfaceOntology/sdgio/issues/18)
+
  * 13.1 Strengthen resilience and adaptive capacity to climate-related hazards and natural disasters in all countries
  * 13.2 Integrate climate change measures into national policies, strategies and planning
  * 13.3 Improve education, awareness-raising and human and institutional capacity on climate change mitigation, adaptation, impact reduction and early warning
