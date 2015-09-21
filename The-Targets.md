@@ -135,7 +135,7 @@ Each target is related to a goal, which delimits each section of the content bel
  * 11.c Support least developed countries, including through financial and technical assistance, in building sustainable and resilient buildings utilizing local materials
 
 ## Goal  12. Ensure sustainable consumption and production patterns
-
+See [Issue 16](https://github.com/SDG-InterfaceOntology/sdgio/issues/16)
  * 12.1 Implement the 10-year framework of programmes on sustainable consumption and production, all countries taking action, with developed countries taking the lead, taking into account the development and capabilities of developing countries
  * 12.2 By 2030, achieve the sustainable management and efficient use of natural resources
  * 12.3 By 2030, halve per capita global food waste at the retail and consumer levels and reduce food losses along production and supply chains, including post-harvest losses
