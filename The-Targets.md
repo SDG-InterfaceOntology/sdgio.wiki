@@ -65,6 +65,8 @@ Each target is related to a goal, which delimits each section of the content bel
 
 ## Goal  6. Ensure availability and sustainable management of water and sanitation for all
 
+See [Issue 20](https://github.com/SDG-InterfaceOntology/sdgio/issues/20)
+
  * 6.1 By 2030, achieve universal and equitable access to safe and affordable drinking water for all
  * 6.2 By 2030, achieve access to adequate and equitable sanitation and hygiene for all and end open defecation, paying special attention to the needs of women and girls and those in vulnerable situations
  * 6.3 By 2030, improve water quality by reducing pollution, eliminating dumping and minimizing release of hazardous chemicals and materials, halving the proportion of untreated wastewater and substantially increasing recycling and safe reuse globally
