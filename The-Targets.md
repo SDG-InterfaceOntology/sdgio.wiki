@@ -162,6 +162,8 @@ See [Issue 18](https://github.com/SDG-InterfaceOntology/sdgio/issues/18)
 
 ## Goal  14. Conserve and sustainably use the oceans, seas and marine resources for sustainable development
 
+See [Issue 19](https://github.com/SDG-InterfaceOntology/sdgio/issues/19)
+
  * 14.1 By 2025, prevent and significantly reduce marine pollution of all kinds, in particular from land-based activities, including marine debris and nutrient pollution
  * 14.2 By 2020, sustainably manage and protect marine and coastal ecosystems to avoid significant adverse impacts, including by strengthening their resilience, and take action for their restoration in order to achieve healthy and productive oceans
  * 14.3 Minimize and address the impacts of ocean acidification, including through enhanced scientific cooperation at all levels
