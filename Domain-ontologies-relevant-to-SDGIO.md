@@ -11,8 +11,8 @@ Populations and Communities | |*[PCO]()*| Human communities | Unlikely
 Chemicals and waste || *[CHEBI]()*| | Unlikely
 Informational entities|| IAO| | Unlikely, although substantial extension of some of IAO's branches may be needed.
 Measurement, data collection, monitoring || OBI| | Unlikely, although extension of some of OBI's branches may be needed.
-Diseases || IDO | | Possible for other disease types
-Hazards, accidents and exposures, disasters || | Many hazards are classes in ontologies such as ENVO (e.g. `earthquake`) or PCO (e.g. 'population of grasshoppers' with a 'pest' disposition). Defining hazard as a disposition and importing may be the way to go here. | Yes
+Diseases || IDO, DO | | Possible for other disease types
+Hazards, accidents and exposures, disasters || ExO | Many hazards are classes in ontologies such as ENVO (e.g. `earthquake`) or PCO (e.g. 'population of grasshoppers' with a 'pest' disposition). Defining hazard as a disposition and importing may be the way to go here. | Yes
 Food ||*[ENVO](www.environmentontology.org)* | ENVO is incubating some food classes (environments of many microbes). This domain needs its own ontology with better links to the FAO. | Yes
 Qualities || PATO | 'impoverished', 'resilient', 'robust' belong here, perhaps. | Unlikely
 Human social and economic processes || NA | processes such as education, agricultural activities, immunisation, enforcement, environmental conservation, and benefit sharing probably belong here. | Yes
