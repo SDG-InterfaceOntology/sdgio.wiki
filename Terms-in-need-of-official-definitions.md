@@ -3,3 +3,4 @@ Many terms used in the SDGs seem like they (should) reference one or more offici
 Term | Target(s) | Notes | Potential definition sources
 ---|---|---|---|---
 overcapacity | 14.6 | relies on a definition for capacity |
+appropriate and effective | 14.6 | This suggests that auditing processes and results should be represented in SDGIO | 
