@@ -9,6 +9,6 @@ framework | 12.4 | probably directive information, a plan with specifications |
 capacity | | most likely a realizable, if not same as 'disposition', difficult topic, cf. 'ability' |
 production | |
 consumption | |
-impact | |
-monitor(ing) | |
-develop(ed)(ing) | |
+monitor (ing) | | an act, synonymous with 'observation'? |
+develop (ed) (ing) | | need to investigate minimum requirements for a developed country |
+implement | | 
