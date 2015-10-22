@@ -39,3 +39,4 @@ develop (ed) (ing) | | need to investigate minimum requirements for a developed 
 implement | | 
 "healthy and productive" oceans | 14 | |
 mortality | 3.1 | in this case, a "ratio", maternal deaths, but in another sense it could refer to the realizable ||
+disease | 3.3 | some specialization may be needed, e.g. 'tropical diseases' | import from OGMS |
