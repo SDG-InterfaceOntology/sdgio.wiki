@@ -2,6 +2,29 @@ Many terms used in the SDGs seem like they (should) reference one or more offici
 
 Note that the "Target(s)" field is a place to note where a certain term was found. If you find another target using the term and the semantics are the same, simply add it to the corresponding cell. If the term's semantics are different from an existing instance, create a new row and note the target in question.
 
+ - access
+ - risk
+ - exposure 
+ - sustainable / sustainability 
+ - benefit
+ - management
+ - implementation 
+ - vulnerability
+ - resilience
+ - robustness 
+ - conservation
+ - impacts
+ - healthy
+ - poverty
+ - restore
+ - promote
+ - inclusive
+ - infrastructure
+ - adopt / adpotion (of measures)
+ - functional
+ - policy 
+ - policy frameworks 
+
 Term | Target(s) | Notes | Potential definition sources
 ---|---|---|---|---
 overcapacity | 14.6 | relies on a definition for capacity |
