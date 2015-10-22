@@ -38,3 +38,4 @@ monitor (ing) | | an act, synonymous with 'observation'? |
 develop (ed) (ing) | | need to investigate minimum requirements for a developed country |
 implement | | 
 "healthy and productive" oceans | 14 | |
+mortality | 3.1 | in this case, a "ratio", maternal deaths, but in another sense it could refer to the realizable ||
