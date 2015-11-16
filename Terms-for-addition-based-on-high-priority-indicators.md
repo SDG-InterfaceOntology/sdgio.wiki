@@ -31,13 +31,13 @@ The plain list is followed by a subset of terms identified as immediate candidat
 - operational  
 - energy  
 - intensity  
-- carbon emission  
+- carbon emissions  
 - slum  
-- settlement  
-- inadequate  
-- housing  
+- informal settlement  
+- inadequate housing  
 - land consumption  
 - waste  
+- waste generation   
 - recycling  
 - net permanent loss  
 
@@ -49,18 +49,19 @@ Term | Indicators | Notes | Potential Source | Draft Definition
 employed|1.1.1, 1.3.1, 8.2.1,  8.3.1, 8.5.1, 8.5.2|employee = human and bearer of employee role|<http://purl.obolibrary.org/obo/ERO_0000787> |
 education|4.3.1, 12.8.1|||
 health care service|1.4.1, 1.a.2||
-agriculture||||
-sustainable||||
-household||||
-housing||||
-slum||||
-settlement||||
+sustainable|numerous|sustainability, sustainable basis||
+agricultural household|2.4.3|||
+inadequate housing|11.1.1|||
+slum|11.1.1|||
+informal settlement|11.1.1|||
 rural||||
 urban||||
 ownership||||
 rights bearer||||
-safe||||
-ambient water quality||||
-operational||||
+safe|6.3.1, 6.6.1, 6.2.1|||
+ambient water quality|6.3.2|||
+operational|6.b.1|see targets 8.b, 13.a, 17.8, cf 'established'||
 land consumption||||
 recycling||||
+energy intensity|7.3.1|||
+carbon emissions|9.4.1|||
