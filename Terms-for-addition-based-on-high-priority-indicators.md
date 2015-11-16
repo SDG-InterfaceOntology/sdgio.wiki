@@ -1,4 +1,4 @@
-The purpose of this page is to centralize information for discussion regarding the request for prompt addition of terms related to a subset of proposed indicators. 
+The SDGIO Working Group, UNEP and FAO together with national institutions will be submitting a set of core definitions for SDG data and statistics to the UN System Data Catalogue. The purpose of this page is to centralize information for discussion regarding the request for prompt addition of terms related to a subset of proposed indicators. 
 
 [Summary of Proposed Indicators]( http://unstats.un.org/sdgs/files/meetings/iaeg-sdgs-meeting-02/Outcomes/Agenda%20Item%204%20-%20Review%20of%20proposed%20indicators%20-%202%20Nov%202015.pdf) from Second meeting of IAEG-SDG.
 
