@@ -64,6 +64,6 @@ ambient water quality|6.3.2|not presenting risk||
 operational|6.b.1|see targets 8.b, 13.a, 17.8, cf 'established'||
 land consumption|11.3.1|||
 recycling|12.5.1|recycling rate, material recycled||
-waste|11.6.1, 12.4.1, 12.4.2|Term in ontology, no definition, probably a role, material not used in production or consumption||
+waste|11.6.1, 12.4.1, 12.4.2|Term in ontology (ENVO), no definition, probably a role, material not used in production or consumption|http://purl.obolibrary.org/obo/ENVO_00002264| A role that is realized in some production or consumption process wherein the bearer is 
 energy intensity|7.3.1|||
 carbon emissions|9.4.1|||
