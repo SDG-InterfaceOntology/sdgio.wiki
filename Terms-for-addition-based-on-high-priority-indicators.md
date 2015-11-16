@@ -51,11 +51,12 @@ education|4.3.1, 12.8.1|||
 health care service|1.4.1, 1.a.2||
 sustainable|numerous|sustainability, sustainable basis||
 agricultural household|2.4.3|||
+medicine|3.b.1|drug role|<http://purl.obolibrary.org/obo/CHEBI_23888>|
 inadequate housing|11.1.1|||
 slum|11.1.1|||
 informal settlement|11.1.1|||
-rural||||
-urban||||
+rural|4.5.1, 9.1.1|||
+urban|4.5.1, 11.1.1, 11.6.1|||
 ownership||||
 rights bearer||||
 safe|6.3.1, 6.6.1, 6.2.1|||
