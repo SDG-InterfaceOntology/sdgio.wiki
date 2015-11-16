@@ -46,7 +46,7 @@ The plain list is followed by a subset of terms identified as immediate candidat
 
 Term | Indicators | Notes | Potential Source | Draft Definition
 ---|---|---|---|---
-employed|1.1.1, 1.3.1, 8.2.1,  8.3.1, 8.5.1, 8.5.2|employee = human and bearer of employee role|<http://purl.obolibrary.org/obo/ERO_0000787> |
+employed|1.1.1, 1.3.1, 8.2.1,  8.3.1, 8.5.1, 8.5.2|employee = human and bearer of employee role|<http://purl.obolibrary.org/  obo/ERO_0000787> |
 education|4.3.1, 12.8.1|||
 health care service|1.4.1, 1.a.2||
 sustainable|numerous|sustainability, sustainable basis||
