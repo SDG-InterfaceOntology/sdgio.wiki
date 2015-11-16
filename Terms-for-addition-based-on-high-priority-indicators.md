@@ -57,12 +57,12 @@ slum|11.1.1|||
 informal settlement|11.1.1|||
 rural|4.5.1, 9.1.1|||
 urban|4.5.1, 11.1.1, 11.6.1|||
-ownership||||
-rights bearer||||
-safe|6.3.1, 6.6.1, 6.2.1|||
-ambient water quality|6.3.2|||
+ownership|5.a.1, 5.a.2|land ownership||
+rights bearer|10.3.1|equal rights, human rights||
+safe|6.3.1, 6.6.1, 6.2.1|safely treated and managed||
+ambient water quality|6.3.2|not presenting risk||
 operational|6.b.1|see targets 8.b, 13.a, 17.8, cf 'established'||
-land consumption||||
-recycling||||
+land consumption|11.3.1|||
+recycling|12.5.1|recycling rate, material recycled||
 energy intensity|7.3.1|||
 carbon emissions|9.4.1|||
