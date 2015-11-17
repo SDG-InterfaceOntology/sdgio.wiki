@@ -49,7 +49,7 @@ Term | Indicators | Notes | Potential Source | Draft Definition
 employed|1.1.1, 1.3.1, 8.2.1,  8.3.1, 8.5.1, 8.5.2|employee = human and bearer of employee role|<http://purl.obolibrary.org/obo/ERO_0000787> |
 education|4.3.1, 12.8.1|educational curricula / institution||
 health care service|1.4.1, 1.a.2|health care process|http://purl.obolibrary.org/obo/OGMS_0000096|
-sustainable|numerous|sustainability, sustainable basis||
+sustainable|numerous|sustainability, sustainable basis|SDGIO, but wil we be defining itor elucidating as primitive?|
 agricultural household|2.4.3||ENVO?|
 medicine|3.b.1|drug role|<http://purl.obolibrary.org/obo/CHEBI_23888> or <http://purl.obolibrary.org/obo/OBI_0000040>|
 inadequate housing|11.1.1|||
@@ -66,4 +66,4 @@ land consumption|11.3.1|||
 recycling|12.5.1|recycling rate, material recycled||
 waste|11.6.1, 12.4.1, 12.4.2|Term in ontology (ENVO), no definition, probably a role, material not used in production or consumption|http://purl.obolibrary.org/obo/ENVO_00002264| A role that is realized in some production or consumption process wherein the bearer is discarded or not utilized.
 energy intensity|7.3.1|||
-carbon emissions|9.4.1|||
+carbon emissions|9.4.1|ENVO?||
