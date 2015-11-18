@@ -52,9 +52,9 @@ health care service|1.4.1, 1.a.2|health care process|http://purl.obolibrary.org/
 sustainable|numerous|sustainability, sustainable basis|SDGIO, but will we be defining or elucidating as primitive?|
 agricultural household|2.4.3||Could be a subclass of http://purl.obolibrary.org/obo/PCO_0000024, which is the people who share a home. Could also refer to ENVO:agricultural site, but I think the PCO meaning is the more common sense of the word.|
 medicine|3.b.1|drug role|<http://purl.obolibrary.org/obo/CHEBI_23888> or <http://purl.obolibrary.org/obo/OBI_0000040> or <http://purl.obolibrary.org/obo/DRON_00000001>|
-inadequate housing|11.1.1|||
-slum|11.1.1|||
-informal settlement|11.1.1|||
+inadequate housing|11.1.1|Will need SME feedback on use of 'inadequate'|PCO|
+slum|11.1.1||PCO|
+informal settlement|11.1.1|Will need SME feedback on use of 'informal'|PCO|
 rural|4.5.1, 9.1.1|||
 urban|4.5.1, 11.1.1, 11.6.1|||
 ownership|5.a.1, 5.a.2|land ownership||
