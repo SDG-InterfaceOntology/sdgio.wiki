@@ -9,8 +9,9 @@ subjectClass | subjectClassLabel | relationship | relationshipLabel | objectClas
 -------------|-------------------|--------------|-------------------|-------------|-----------------
 http://purl.unep.org/sdg/SDGIO_00000019 | exposure to contaminated lake flood | http://purl.obolibrary.org/obo/BFO_000005 | has part | http://purl.unep.org/sdg/SDGIO_00000018 | exposure to contaminated water
 
-
-It *does not* include synonym lists or other annotation properties present in the original OWL file.
+*Notes*
+* The edge table export *does not* include synonym lists or other annotation properties present in the original OWL file.
+* Upper level ontology classes (like "independent continuant") are present in this export. These are not likely to be of interest to most users: services importing the table should filter out most subject classes and object classes that are not of relevance to their use case.
 
 
 
