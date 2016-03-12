@@ -1,6 +1,6 @@
 ## SDG browser widget
 
-The UNEPLive portal imports SDGIO and currently displays it in [an SDG portal tab](http://www.uneplive.org/portal#ontologies)
+The [UNEPLive portal](http://www.uneplive.org/portal) imports SDGIO and currently displays it in [an SDG portal tab](http://www.uneplive.org/portal#ontologies)
 
 ### SDGIO Edge Table
 The sdgio.owl [edge table export](https://github.com/SDG-InterfaceOntology/sdgio/blob/master/src/reports/sdgio-edges.csv) is a very simple export of the relationships between classes in SDGIO. It includes the labels of the classes, their PURLs, and the relations connecting them in the following format:
