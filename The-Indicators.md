@@ -11,7 +11,7 @@ From [Transforming our world](https://sustainabledevelopment.un.org/post2015/tra
 Browse final list of proposed indicators [here](https://github.com/SDG-InterfaceOntology/sdgio/blob/master/docs/term%20lists/Final%20List%20proposed%20SDG%20indicators%2027Feb16.pdf). A simple table shall be posted soon.
 
 
-SDG_i_ID | SDG_i_num | SDG_i_text | SDG_target_id
+indicator ID | indicator numeric code | indicator text | target id
 ---------|-----------|------------|---------------
 1 | 1.1.1  | 1.1.1 Proportion of population below the international poverty line, by sex, age, employment status and geographical location (urban/rural)  | 1
 2 | 1.2.1  | 1.2.1 Proportion of population living below the national poverty line, by sex and age  | 2
