@@ -8,7 +8,7 @@ From [Transforming our world](https://sustainabledevelopment.un.org/post2015/tra
 
 ***
 
-Browse final list of proposed indicators [here](https://github.com/SDG-InterfaceOntology/sdgio/blob/master/docs/term%20lists/Final%20List%20proposed%20SDG%20indicators%2027Feb16.pdf). A simple table is available below:
+Browse final list of proposed indicators [here](https://github.com/SDG-InterfaceOntology/sdgio/blob/master/docs/term%20lists/Final%20List%20proposed%20SDG%20indicators%2027Feb16.pdf). A simple table is available below. See [here](https://github.com/SDG-InterfaceOntology/sdgio/wiki/Parse-of-Indicators-for-Potential-Classes-in-SDGIO) for a parse of the indicators for potential classes.
 
 
 indicator ID | indicator numeric code | indicator text | target id
