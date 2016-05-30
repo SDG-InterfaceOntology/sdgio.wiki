@@ -1,4 +1,4 @@
-The original document can be found [here](), which includes a flat list of candidate terms in Sheet 2.
+The original document can be found [here](https://github.com/SDG-InterfaceOntology/sdgio/blob/master/docs/term%20lists/SDG%20Terms%20by%20Indicator.xlsx), which includes a flat list of candidate terms in Sheet 2.
 
 
 Indicator Number | Indicator Description | Terms ---> | | | | | | | | |
