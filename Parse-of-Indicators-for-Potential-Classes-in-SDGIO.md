@@ -1,3 +1,6 @@
+The original document can be found [here](), which includes a flat list of candidate terms in Sheet 2.
+
+
 Indicator Number | Indicator Description | Terms ---> | | | | | | | | |
 ---|---|---|---|---|---|----|---|----|----|----|---
 1.1.1 | Proportion of population below international poverty line disaggregated by sex, age group, employment status, and geographical location (urban/rural)  | international poverty line (living below) | (biological) sex | urban | rural | population | employment status | age group |  | 
@@ -230,5 +233,3 @@ reported by victim | law enforcement agencies |  |  |  |  |  |  |
 17.18.2* | Number of countries that have national statistical legislation that complies with the Fundamental Principles of Official Statistics  | national statistical legislation | Fundamental Principles of Official Statistics  |  |  |  |  |  |  | 
 17.19.1 | Dollar value of all resources made available to strengthen statistical capacity in developing countries  | statistical capacity |  |  |  |  |  |  |  | 
 17.19.2* | Inclusive Wealth Index  | inclusive wealth |  |  |  |  |  |  |  | 
- |  |  |  |  |  |  |  |  |  | 
- |  |  |  |  |  |  |  |  |  | 
